@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>onlywAI · Encuentra la IA para tu tarea</title>
+  <meta name="description" content="Elige una categoría y descubre las mejores inteligencias artificiales para esa tarea.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <span class="marca">onlywAI</span>
+      <button id="btn-tema" class="btn-tema" type="button" aria-pressed="false">Modo oscuro</button>
+    </div>
+  </header>
+
+  <main id="contenido" class="contenedor">
+    <!-- Pantalla 1: categorías -->
+    <section id="vista-inicio" aria-labelledby="titulo-inicio">
+      <div class="hero">
+        <h1 id="titulo-inicio">Encuentra la IA que necesitas para tu tarea</h1>
+        <p class="hero__texto">Elige una categoría y mira las mejores opciones, qué las diferencia y si son gratis o de pago.</p>
+        <form class="buscador" role="search" onsubmit="return false">
+          <label for="buscar" class="buscador__label">Buscar categoría o IA</label>
+          <input id="buscar" type="search" placeholder="Ej.: editar vídeos, ChatGPT, música…" autocomplete="off">
+        </form>
+      </div>
+      <p id="estado" class="estado" role="status" aria-live="polite"></p>
+      <ul id="rejilla" class="rejilla" aria-label="Categorías"></ul>
+    </section>
+
+    <!-- Pantalla 2: IA de una categoría -->
+    <section id="vista-categoria" aria-labelledby="titulo-categoria" hidden>
+      <button id="btn-volver" class="btn-volver" type="button">← Volver a categorías</button>
+      <h2 id="titulo-categoria" tabindex="-1"></h2>
+      <p id="subtitulo-categoria" class="hero__texto"></p>
+      <ul id="lista-ia" class="lista-ia"></ul>
+    </section>
+  </main>
+
+  <footer class="pie contenedor">
+    <p>Los planes y precios cambian con frecuencia: confirma en el sitio oficial de cada herramienta antes de pagar.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
